@@ -1,5 +1,5 @@
 # CS464 Assignment 05 · RUHMA BINTE ASAD · BSCS25107
-**Video (90–180 s):** [Google Drive link](...)
+**Video (90–180 s):** [Google Drive link](https://drive.google.com/file/d/1xJOBs_rFPLmIw74k17GfS3TRx7LPI04v/view?usp=sharing)
 
 ##### Level 1
 <p>
@@ -34,7 +34,7 @@
 | Level  2 | Late Afternoon | #FFC178 · 0.95 | #5A6B8C | #C0B49E · 0.004 | some m | Baked | Orange sun for late light and light dusty fog to add depth.|
 | Level 3 | night, by the fire | #4A5A78 · 0.28 | #232C44 | #0E131C · 0.010 | 1 · 9 m | Baked/Mixed | Dimmest sun , so only the fire lamp lights the goal. Dark blue ambient keeps the shadows from going black. |
 | Level 4 | ice cavern | #BFE6FF · 0.55 | #3E5C78 | #16324A · 0.020 | 1 · 7 m | realtime | Cold cyan sun and a blue fog make the cavern feel closed and cold.|
-| Level 5 | the storm | #C8CFDC · 0.50 | #55606E | #3A4048 · 0.030 | 1 · 12 m | realtime | Flat grey light and the thickest fog  hide the far side, so the player sees only what is near. The lighted up pickups guide the way. |
+| Level 5 | the storm | #C8CFDC · 0.50 | #55606E | #9AA5B4 · 0.030 | 1 · 12 m | realtime | Flat grey light and the thickest fog  hide the far side, so the player sees only what is near. The lighted up pickups guide the way. |
 
 ## The door
 | | Value | Why |
@@ -48,7 +48,7 @@
 ## The pickup
 | Spin · bob | Phase across a row | Pooled | Why |
 |---|---|---|---|
-| **90° a second · 0.12 m at 1.5 bobs a second** | bobPhase 0, 1, 2 and so on | [pooled, 12 prewarmed, - ] | Spin uses deg/s so it is one turn every 4 s at any frame rate. Also,  sine reverses by itself, and a phase keeps the row out of step. |
+| **90° a second · 0.12 m at 1.5 bobs a second** | bobPhase 0, 1, 2 and so on |pooled, 48 prewarmed | Spin uses deg/s so it is one turn every 4 s at any frame rate. Also,  sine reverses by itself, and a phase keeps the row out of step. |
 
 ## The frame, in a development build
 
