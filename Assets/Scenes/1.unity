@@ -372,6 +372,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FrameStat
       objectReference: {fileID: 0}
+    - target: {fileID: 6587092713306413976, guid: aa477b8461551b1448fda8745dbe11dd, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2627,7 +2631,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2217279228520589199, guid: 75db17bcc2643c1438008d738891e62e, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4004789143209424568, guid: 75db17bcc2643c1438008d738891e62e, type: 3}
       propertyPath: m_LocalPosition.x
