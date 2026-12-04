@@ -1267,6 +1267,18 @@ PrefabInstance:
       propertyPath: player
       value: 
       objectReference: {fileID: 1368273137}
+    - target: {fileID: 4509406595185640131, guid: b92e8e0a3eac6b24d9bb2daa5f7aed07, type: 3}
+      propertyPath: openClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 684a69bf2bce4544f8a8c2a249b84e1f, type: 3}
+    - target: {fileID: 4509406595185640131, guid: b92e8e0a3eac6b24d9bb2daa5f7aed07, type: 3}
+      propertyPath: closeClip
+      value: 
+      objectReference: {fileID: 8300000, guid: aa34f30838abca2468ea2eeddaf99650, type: 3}
+    - target: {fileID: 4509406595185640131, guid: b92e8e0a3eac6b24d9bb2daa5f7aed07, type: 3}
+      propertyPath: sfxPlayer
+      value: 
+      objectReference: {fileID: 1297606122}
     - target: {fileID: 4984798422283504546, guid: b92e8e0a3eac6b24d9bb2daa5f7aed07, type: 3}
       propertyPath: m_LocalPosition.x
       value: -12.15
@@ -1705,6 +1717,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 3fabe81819e96824788e77e3e4cdf193, type: 3}
+--- !u!114 &1297606122 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3009514351459064207, guid: 3fabe81819e96824788e77e3e4cdf193, type: 3}
+  m_PrefabInstance: {fileID: 1297606121}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 334c7d377575e2443b429c17fbde8790, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SFXplayer
 --- !u!1001 &1352988662
 PrefabInstance:
   m_ObjectHideFlags: 0
