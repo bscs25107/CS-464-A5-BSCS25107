@@ -102,7 +102,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Door
   animator: {fileID: 8466028915514566595}
   player: {fileID: 0}
-  range: 8
+  range: 9
   closeDelay: 1.5
 --- !u!1 &8560110647874204764
 GameObject:

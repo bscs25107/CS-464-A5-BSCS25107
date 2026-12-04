@@ -127,6 +127,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2080289287}
     m_Modifications:
+    - target: {fileID: 673518219671652420, guid: 26ae6f83e9b2e3547ac48b7abff91315, type: 3}
+      propertyPath: bobPhase
+      value: 4
+      objectReference: {fileID: 0}
     - target: {fileID: 6258730164904468647, guid: 26ae6f83e9b2e3547ac48b7abff91315, type: 3}
       propertyPath: m_Name
       value: Pickup (7)
@@ -1084,6 +1088,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2080289287}
     m_Modifications:
+    - target: {fileID: 673518219671652420, guid: 26ae6f83e9b2e3547ac48b7abff91315, type: 3}
+      propertyPath: bobPhase
+      value: 5
+      objectReference: {fileID: 0}
     - target: {fileID: 6258730164904468647, guid: 26ae6f83e9b2e3547ac48b7abff91315, type: 3}
       propertyPath: m_Name
       value: Pickup (2)
@@ -1392,6 +1400,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2080289287}
     m_Modifications:
+    - target: {fileID: 673518219671652420, guid: 26ae6f83e9b2e3547ac48b7abff91315, type: 3}
+      propertyPath: bobPhase
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6258730164904468647, guid: 26ae6f83e9b2e3547ac48b7abff91315, type: 3}
       propertyPath: m_Name
       value: Pickup (5)
@@ -1694,6 +1706,10 @@ PrefabInstance:
       propertyPath: sun
       value: 
       objectReference: {fileID: 891949112}
+    - target: {fileID: 7532718461773841495, guid: a9288f79104f5db45bc4fbf4bacdb647, type: 3}
+      propertyPath: introDoor
+      value: 
+      objectReference: {fileID: 1172109518}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1789,6 +1805,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2080289287}
     m_Modifications:
+    - target: {fileID: 673518219671652420, guid: 26ae6f83e9b2e3547ac48b7abff91315, type: 3}
+      propertyPath: bobPhase
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6258730164904468647, guid: 26ae6f83e9b2e3547ac48b7abff91315, type: 3}
       propertyPath: m_Name
       value: Pickup (6)
@@ -2749,6 +2769,94 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1165483012}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1001 &1172109517
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 4345296719013134453, guid: b92e8e0a3eac6b24d9bb2daa5f7aed07, type: 3}
+      propertyPath: m_Name
+      value: DOOR
+      objectReference: {fileID: 0}
+    - target: {fileID: 4509406595185640131, guid: b92e8e0a3eac6b24d9bb2daa5f7aed07, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 1368273137}
+    - target: {fileID: 4984798422283504546, guid: b92e8e0a3eac6b24d9bb2daa5f7aed07, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -8.91
+      objectReference: {fileID: 0}
+    - target: {fileID: 4984798422283504546, guid: b92e8e0a3eac6b24d9bb2daa5f7aed07, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.36
+      objectReference: {fileID: 0}
+    - target: {fileID: 4984798422283504546, guid: b92e8e0a3eac6b24d9bb2daa5f7aed07, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -15.39
+      objectReference: {fileID: 0}
+    - target: {fileID: 4984798422283504546, guid: b92e8e0a3eac6b24d9bb2daa5f7aed07, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4984798422283504546, guid: b92e8e0a3eac6b24d9bb2daa5f7aed07, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4984798422283504546, guid: b92e8e0a3eac6b24d9bb2daa5f7aed07, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4984798422283504546, guid: b92e8e0a3eac6b24d9bb2daa5f7aed07, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4984798422283504546, guid: b92e8e0a3eac6b24d9bb2daa5f7aed07, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4984798422283504546, guid: b92e8e0a3eac6b24d9bb2daa5f7aed07, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4984798422283504546, guid: b92e8e0a3eac6b24d9bb2daa5f7aed07, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5653330642223391041, guid: b92e8e0a3eac6b24d9bb2daa5f7aed07, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 4.6992655
+      objectReference: {fileID: 0}
+    - target: {fileID: 5653330642223391041, guid: b92e8e0a3eac6b24d9bb2daa5f7aed07, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 7.717056
+      objectReference: {fileID: 0}
+    - target: {fileID: 5653330642223391041, guid: b92e8e0a3eac6b24d9bb2daa5f7aed07, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 3.316
+      objectReference: {fileID: 0}
+    - target: {fileID: 5653330642223391041, guid: b92e8e0a3eac6b24d9bb2daa5f7aed07, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.1349
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: b92e8e0a3eac6b24d9bb2daa5f7aed07, type: 3}
+--- !u!114 &1172109518 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4509406595185640131, guid: b92e8e0a3eac6b24d9bb2daa5f7aed07, type: 3}
+  m_PrefabInstance: {fileID: 1172109517}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58c09468dc3f0d64ba733bb8c6a813e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Door
 --- !u!4 &1181992371 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6017141923220646104, guid: 0e8d3693f7227454ebc7750465893095, type: 3}
@@ -3175,6 +3283,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2080289287}
     m_Modifications:
+    - target: {fileID: 673518219671652420, guid: 26ae6f83e9b2e3547ac48b7abff91315, type: 3}
+      propertyPath: bobPhase
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6258730164904468647, guid: 26ae6f83e9b2e3547ac48b7abff91315, type: 3}
       propertyPath: m_Name
       value: Pickup (4)
@@ -4382,6 +4494,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2080289287}
     m_Modifications:
+    - target: {fileID: 673518219671652420, guid: 26ae6f83e9b2e3547ac48b7abff91315, type: 3}
+      propertyPath: bobPhase
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: 6258730164904468647, guid: 26ae6f83e9b2e3547ac48b7abff91315, type: 3}
       propertyPath: m_Name
       value: Pickup (3)
@@ -5247,3 +5363,4 @@ SceneRoots:
   - {fileID: 1188724928}
   - {fileID: 766669808}
   - {fileID: 533350123}
+  - {fileID: 1172109517}
