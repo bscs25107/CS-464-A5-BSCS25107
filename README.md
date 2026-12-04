@@ -48,7 +48,7 @@
 ## The pickup
 | Spin · bob | Phase across a row | Pooled | Why |
 |---|---|---|---|
-| **90° a second · 0.12 m at 1.5 bobs a second** | bobPhase 0, 1, 2 and so on | [pooled, 12 prewarmed, - ] | Spin uses deg/s so it is one turn every 4 s at any frame rate. Also,  sine reverses by itself, and a phase keeps the row out of step. |
+| **90° a second · 0.12 m at 1.5 bobs a second** | bobPhase 0, 1, 2 and so on |pooled, 48 prewarmed | Spin uses deg/s so it is one turn every 4 s at any frame rate. Also,  sine reverses by itself, and a phase keeps the row out of step. |
 
 ## The frame, in a development build
 
