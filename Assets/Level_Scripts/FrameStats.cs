@@ -45,7 +45,7 @@ public class FrameStats : MonoBehaviour
         nextUpdate = Time.unscaledTime + 0.25f;          // chaar baar a second
 
         sb.Clear();
-        sb.Append("Frame ").Append(sumMs / frames).Append(" ms (worst ").Append(worstMs).Append(")\n");
+        sb.Append("Frame ").Append((sumMs / frames).ToString("F1")).Append(" ms (worst ").Append(worstMs.ToString("F1")).Append(")\n");
         sb.Append("Batches ").Append(batches.LastValue).Append('\n');
         sb.Append("GC ").Append(gcAlloc.LastValue).Append(" B");
         label.SetText(sb);

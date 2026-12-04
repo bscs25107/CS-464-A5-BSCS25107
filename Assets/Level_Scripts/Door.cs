@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Audio;
 using UnityEngine.InputSystem;
 
 public class Door : MonoBehaviour
@@ -9,11 +10,13 @@ public class Door : MonoBehaviour
     [SerializeField] Transform player;
     [SerializeField] float range = 3f;
     [SerializeField] float closeDelay = 1.5f;
-
+    [Header("Audio")]
+    [SerializeField] SFXplayer sfxPlayer;
+    [SerializeField] AudioClip openClip;
+    [SerializeField] AudioClip closeClip;
     public bool IsOpen { get; private set; }
     float leftAt = -1f;
 
-    // Bool sirf yahan likha jata hai: E key, lever, intro, sab isi ko call karein.
     public void SetOpen(bool value)
     {
         IsOpen = value;
@@ -24,7 +27,6 @@ public class Door : MonoBehaviour
     void Update()
     {
         bool near = (player.position - transform.position).sqrMagnitude <= range * range;
-        Debug.Log("dist " + Vector3.Distance(player.position, transform.position) + " near " + near);
 
         if (near && !IsOpen && Keyboard.current != null && Keyboard.current.eKey.wasPressedThisFrame)
         {
@@ -42,11 +44,13 @@ public class Door : MonoBehaviour
         }
     }
 
-    // Animation Event target: Door_Open par "door-open", Door_Close par "door-shut"
     public void OnDoorSound(string id)
     {
-        // Assignment 04 ka SfxPlayer yahan lagao, apne method ke naam ke mutabiq.
-        // Maslan: SfxPlayer.Instance.Play(id);
-        Debug.Log("Door sound: " + id);   // test ke baad hata do
+        if (sfxPlayer == null) return;
+
+        if (id == "door-open" && openClip != null)
+            sfxPlayer.Play(openClip);   // If your method in SFXplayer.cs has a different name (e.g. PlaySFX), match it here
+        else if (id == "door-shut" && closeClip != null)
+            sfxPlayer.Play(closeClip);
     }
 }

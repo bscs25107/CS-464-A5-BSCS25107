@@ -276,7 +276,7 @@ AnimationClip:
   m_Events:
   - time: 0.6166667
     functionName: OnDoorSound
-    data: door_shut
+    data: door-shut
     objectReferenceParameter: {fileID: 0}
     floatParameter: 0
     intParameter: 0
