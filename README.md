@@ -20,7 +20,10 @@
 
 ##### Before
 <img src="Docs/b1.png" width="240" alt="FrameStats on the HUD of a build">
-<img src="Docs/b2.png" width="240" alt="FrameStats on the HUD of a build">
+<img src="Docs/b.png" width="240" alt="FrameStats on the HUD of a build">
+
+##### After
+<img src="Docs/a.png" width="240" alt="FrameStats on the HUD of a build">
 </p>
 
 ## The lights
@@ -87,7 +90,5 @@ My worst frame was 100.4 ms against a 16.7 ms budget, and the average was 94.5 m
 |Ambient Soundscape with Shimmer.flac|NickR2020|[Link](https://freesound.org/people/NickR2020/sounds/520598/)|Ambient Soundscape with Shimmer.flac by NickR2020 -- https://freesound.org/s/520598/ -- License: Attribution 3.0|
 |slap_|Firecat_the_potato_YT|[Link](https://freesound.org/people/Firecat_the_potato_YT/sounds/551309/)|slap_ by Firecat_the_potato_YT -- https://freesound.org/s/551309/ -- License: Creative Commons 0|
 | Sparkle Burst |Qvantor | [Link](https://freesound.org/people/Qvantor/sounds/880771/)|Sparkle Burst by Qvantor -- https://freesound.org/s/880771/ -- License: Creative Commons 0 |
-| Car Door Shut |adamdavidsmith | [Link](https://freesound.org/people/adamdavidsmith/sounds/877135/)|Car Door Shut by adamdavidsmith -- https://freesound.org/s/877135/ -- License: Creative Commons 0
-|
-| open treasure sound |METKIR | [Link](https://freesound.org/people/METKIR/sounds/629534/)|open treasure sound by METKIR -- https://freesound.org/s/629534/ -- License: Attribution 4.0
-|
+| Car Door Shut |adamdavidsmith | [Link](https://freesound.org/people/adamdavidsmith/sounds/877135/)|Car Door Shut by adamdavidsmith -- https://freesound.org/s/877135/ -- License: Creative Commons 0|
+| open treasure sound |METKIR | [Link](https://freesound.org/people/METKIR/sounds/629534/)|open treasure sound by METKIR -- https://freesound.org/s/629534/ -- License: Attribution 4.0|
